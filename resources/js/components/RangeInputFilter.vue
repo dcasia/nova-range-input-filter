@@ -8,7 +8,7 @@
 
             <div class="flex flex-no-wrap items-center">
 
-                <input class="block w-full form-control form-input form-control-bordered"
+                <input class="block w-full min-w-0 form-control form-input form-control-bordered"
                     name="from"
                     :type="filter.inputType || 'number'"
                     :placeholder="filter.fromPlaceholder"
@@ -20,7 +20,7 @@
                     {{ filter.dividerLabel || __('to') }}
                 </div>
 
-                <input class="block w-full form-control form-input form-control-bordered"
+                <input class="block w-full min-w-0 form-control form-input form-control-bordered"
                     name="to"
                     :type="filter.inputType || 'number'"
                     :placeholder="filter.toPlaceholder"
